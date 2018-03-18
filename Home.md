@@ -4,14 +4,4 @@ Welcome to the Networks_GitI wiki!
 * Puppet - server side app
   PuppetMaster - client side app
 * to be continue either to crawler or some kind of irc 
-                _
-                 \`\
-       /./././.   | |
-     /        `/. | |
-    /     __    `/'/'
- /\__/\ /'  `\    /
-|  oo  |      `.,.|
- \vvvv/        ||||
-   ||||        ||||
-   ||||        ||||
-   `'`'        `'`'
+
